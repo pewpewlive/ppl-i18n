@@ -57,11 +57,11 @@ the feasibility.
 * 🇦🇩 [Catalan](/translations/cat.po) (96% complete; 19 remaining)
 * 🇫🇷 [French](/translations/fra.po) (96% complete; 19 remaining)
 * 🇭🇺 [Hungarian](/translations/hun.po) (96% complete; 19 remaining)
-* 🇧🇷 [Portuguese](/translations/por.po) (96% complete; 19 remaining)
 * 🇱🇹 [Lithuanian](/translations/lit.po) (100% complete! 🎉)
+* 🇧🇷 [Portuguese](/translations/por.po) (100% complete! 🎉)
 * 🇷🇺 [Russian](/translations/rus.po) (100% complete! 🎉)
 * 🇪🇸 [Spanish](/translations/spa.po) (100% complete! 🎉)
 * 🇻🇳 [Vietnamese](/translations/vie.po) (100% complete! 🎉)
 * 🥰 [UwU](/translations/uwu.po) (100% complete! 🎉)
 
-> Report generated on Oct 23 2026 22:03:35 UTC
+> Report generated on Dec 09 2026 23:17:46 UTC
