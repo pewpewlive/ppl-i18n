@@ -46,7 +46,6 @@ the feasibility.
 * 🇳🇱 [Dutch](/translations/nld.po) (72% complete; 148 remaining)
 * 🇵🇭 [Tagalog](/translations/tgl.po) (73% complete; 140 remaining)
 * 🇹🇷 [Turkish](/translations/tur.po) (78% complete; 117 remaining)
-* 🇬🇷 [Greek](/translations/ell.po) (79% complete; 108 remaining)
 * 🇮🇩 [Indonesian](/translations/ind.po) (79% complete; 108 remaining)
 * 🇮🇹 [Italian](/translations/ita.po) (79% complete; 108 remaining)
 * 🇬🇪 [Georgian](/translations/kat.po) (79% complete; 108 remaining)
@@ -57,6 +56,7 @@ the feasibility.
 * 🇦🇩 [Catalan](/translations/cat.po) (96% complete; 19 remaining)
 * 🇫🇷 [French](/translations/fra.po) (96% complete; 19 remaining)
 * 🇭🇺 [Hungarian](/translations/hun.po) (96% complete; 19 remaining)
+* 🇬🇷 [Greek](/translations/ell.po) (100% complete! 🎉)
 * 🇱🇹 [Lithuanian](/translations/lit.po) (100% complete! 🎉)
 * 🇧🇷 [Portuguese](/translations/por.po) (100% complete! 🎉)
 * 🇷🇺 [Russian](/translations/rus.po) (100% complete! 🎉)
@@ -64,4 +64,4 @@ the feasibility.
 * 🇻🇳 [Vietnamese](/translations/vie.po) (100% complete! 🎉)
 * 🥰 [UwU](/translations/uwu.po) (100% complete! 🎉)
 
-> Report generated on Dec 09 2026 23:17:46 UTC
+> Report generated on Dec 19 2026 22:49:49 UTC
