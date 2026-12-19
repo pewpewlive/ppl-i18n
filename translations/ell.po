@@ -5,7 +5,7 @@
 #. "In Eskiv, score 10000 or more"
 #: /client/application/pewpewlive/account/achievements_description.cpp:27
 msgid "In %1$s, score %2$s or more."
-msgstr "Στο %1$s, σκόρ %2$s ή παραπάνω."
+msgstr "Στο %1$s, σκόραρε %2$s ή παραπάνω."
 
 #. The template for the description of inertic 1p score-related
 #. achievements. here "1p" means single player (as opposed for example to
@@ -16,31 +16,31 @@ msgstr "Στο %1$s, σκόρ %2$s ή παραπάνω."
 #. "In Eskiv, score 10000 or more with an inertic ship in 1p."
 #: /client/application/pewpewlive/account/achievements_description.cpp:40
 msgid "In %1$s, score %2$s or more with an inertic ship in 1p."
-msgstr ""
+msgstr "Στο %1$s, σκόραρε %2$s ή παραπάνω με το inertic πλοίο στο singleplayer."
 
 #. Title of the screen shown before the start of a blitz round.
 #. The %s is replaced with a number, for example:
 #. "Get ready for round 2 / 4!"
 #: /client/application/pewpewlive/blitz/blitz_ui.cpp:25
 msgid "Get ready for round %s!"
-msgstr ""
+msgstr "Ετοιμαστείτε για τον γύρο %s!"
 
 #. Title of the screen that shows the score of every player at the end of a
 #. Blitz round.
 #: /client/application/pewpewlive/blitz/blitz_ui.cpp:86
 msgid "Round results"
-msgstr ""
+msgstr "Αποτελέσματα γύρου"
 
 #. Title of the screen that shows the rankings of all the players after
 #. multiple rounds of Blitz.
 #: /client/application/pewpewlive/blitz/blitz_ui.cpp:192
 msgid "Overall ranking"
-msgstr ""
+msgstr "Βαθμολογόγηση"
 
 #. The string shown when a Blitz round is finished
 #: /client/application/pewpewlive/blitz/blitz_ui.cpp:293
 msgid "Round finished!"
-msgstr ""
+msgstr "Τέλος γύρου!"
 
 #. A floating message shown when the player takes damage. Feel free to
 #. adapt the message to your language.
@@ -302,13 +302,13 @@ msgstr "UI Χρώμα"
 #. links the Mace head to the player's ship
 #: /client/application/pewpewlive/player_data/player_unlocked_items.h:45
 msgid "Mace Shaft"
-msgstr ""
+msgstr "Βάση Απελατικιού"
 
 #. Describes a type of unlockable item. The design shown when a loop of
 #. the Wall Trail weapon closes and explodes.
 #: /client/application/pewpewlive/player_data/player_unlocked_items.h:48
 msgid "Wall Trail"
-msgstr ""
+msgstr "Ίχνος Τείχου"
 
 #: /client/application/pewpewlive/player_data/sync/data_synchronizer.cpp:199
 msgid "Failed to download data"
@@ -324,57 +324,57 @@ msgstr "Απέτυχε να κατεβεί αντίγραφο δεδομένων
 
 #: /client/application/pewpewlive/quests/quest.cpp:10
 msgid "In any official level"
-msgstr ""
+msgstr "Σε οποιοδήποτε επίσημο επίπεδο"
 
 #: /client/application/pewpewlive/quests/quest.cpp:13
 msgid "In level %s"
-msgstr ""
+msgstr "Στο επίπεδο %s"
 
 #: /client/application/pewpewlive/quests/quest.cpp:18
 msgid "In levels %s"
-msgstr ""
+msgstr "Στα επίπεδα %s"
 
 #. Shown in a notification when you improve your quest progress.
 #. Example of what it looks like:
 #. "Destroy 200 ROLLING_CUBE: 20 / 100 ⇨ 30 / 100"
 #: /client/application/pewpewlive/quests/quest_manager.cpp:18
 msgid "%s: %s ⇨ %s"
-msgstr ""
+msgstr "%s: %s ⇨ %s"
 
 #. Shown in a notification when you complete a quest.
 #. Example of what it looks like:
 #. "Reach 8900 in one game: Complete! (20 / 100 ⇨ 30 / 100)"
 #: /client/application/pewpewlive/quests/quest_manager.cpp:23
 msgid "%s: Complete! (%s ⇨ %s)"
-msgstr ""
+msgstr "%s: Ολοκληρωμένο! (%s ⇨ %s)"
 
 #. The description of the quest that involves playing destroying a certain
 #. amount of enemies. The %1$s is replaced by a number. The %2$s is replaced
 #. by an enemy name. For example: "Destroy 200 Motherships"
 #: /client/application/pewpewlive/quests/quests.cpp:114
 msgid "Destroy %1$s %2$s"
-msgstr ""
+msgstr "Κατέστρεψε %1$s %2$s"
 
 #. The description of the quest that involves reaching a certain score.
 #. The %s is replaced by a number, for example:
 #. "Reach the score of 10000"
 #: /client/application/pewpewlive/quests/quests.cpp:168
 msgid "Reach %s in one game"
-msgstr ""
+msgstr "Φτάσε %s σε ένα παιχνίδι"
 
 #. The description of the quest that involves surviving for a certain
 #. duration. The %s is replaced by a duration, for example: "Survive for 3
 #. minutes" "Survive for 40 seconds"
 #: /client/application/pewpewlive/quests/quests.cpp:210
 msgid "Survive for %s in one game"
-msgstr ""
+msgstr "Επιβίωσε για %s σε ένα παιχνίδι"
 
 #. The description of the quest that involves playing accumulating a certain
 #. amount of pointonium. The %s is replaced by an amount, for example: "Farm
 #. 10000 points from pointonum"
 #: /client/application/pewpewlive/quests/quests.cpp:256
 msgid "Farm %s points from pointonium"
-msgstr ""
+msgstr "Μάζεψε %s σκόρ από κρύσταλλα"
 
 #. The description of the quest that involves playing a certain duration.
 #. The %s is replaced by a duration, for example:
@@ -382,18 +382,18 @@ msgstr ""
 #. "Play for 40 seconds"
 #: /client/application/pewpewlive/quests/quests.cpp:302
 msgid "Play for %s"
-msgstr ""
+msgstr "Παίξε για %s"
 
 #. The description of the quest that involves playing multiplayer for a
 #. certain duration. The %s is replaced by a duration, for example: "Play
 #. multiplayer for 3 minutes" "Play multiplayer for 40 seconds"
 #: /client/application/pewpewlive/quests/quests.cpp:340
 msgid "Play multiplayer for %s"
-msgstr ""
+msgstr "Παίξε multiplayer για %s"
 
 #: /client/application/pewpewlive/score/add_score.cpp:16
 msgid "3p/4p multiplayer is experimental; Not saving score"
-msgstr ""
+msgstr "3π/4π multiplayer είναι πειραματικό. Σκόρ δεν αποθηκεύεται"
 
 #: /client/application/pewpewlive/state/game_network_message_parser.cpp:58
 msgid "%s left the game"
@@ -487,7 +487,7 @@ msgstr "Επανάληψη"
 #. "Continuing in 13.23 seconds"
 #: /client/application/pewpewlive/ui/pause_ui.cpp:141
 msgid "Continuing in %s seconds"
-msgstr ""
+msgstr "Συνεχίζεται σε %s δευτερόλεπτα"
 
 #: /client/application/pewpewlive/ui/screens/accounts/screen_account_url_request.cpp:79
 msgid "Loading..."
@@ -658,7 +658,7 @@ msgstr "Πρέπει να είστε συνδεδεμένος για να δεί
 #. a Blitz while not signed-in.
 #: /client/application/pewpewlive/ui/screens/accounts/screen_signed_out.cpp:109
 msgid "You need to be signed-in to join Blitzes"
-msgstr ""
+msgstr "Πρέπει να είστε εγγεγραμμένος για να μπείτε σε Blitzes"
 
 #: /client/application/pewpewlive/ui/screens/accounts/screen_signed_out.cpp:121
 msgid "Your account"
@@ -746,7 +746,7 @@ msgstr "Παγκόσμια leaderboards"
 
 #: /client/application/pewpewlive/ui/screens/screen_career.cpp:71
 msgid "Blitz leaderboard"
-msgstr ""
+msgstr "Blitz leaderboard"
 
 #. The text shown in the career screen that explains that the
 #. stars and medals shown are *not* specific to an era.
@@ -781,15 +781,15 @@ msgstr "Επιτεύγματα"
 
 #: /client/application/pewpewlive/ui/screens/screen_career.cpp:221
 msgid "Extra XP"
-msgstr ""
+msgstr "Έξτρα XP"
 
 #: /client/application/pewpewlive/ui/screens/screen_career.cpp:246
 msgid "Quests: %s XP"
-msgstr ""
+msgstr "Αποστολές: %s XP"
 
 #: /client/application/pewpewlive/ui/screens/screen_career.cpp:251
 msgid "Badges: %s XP"
-msgstr ""
+msgstr "Σήματα: %s XP"
 
 #: /client/application/pewpewlive/ui/screens/screen_configure_gamepad.cpp:61
 msgid "Configure Gamepad"
@@ -868,13 +868,13 @@ msgstr "Βρωμιά Φακού"
 #. produce lens flares.
 #: /client/application/pewpewlive/ui/screens/screen_configure_graphics.cpp:147
 msgid "Lens flare"
-msgstr ""
+msgstr "Αναλαμπή φακού"
 
 #. The name of the setting category for choosing whether bright lights
 #. have star shaped streaks, like with a star filter on a camera.
 #: /client/application/pewpewlive/ui/screens/screen_configure_graphics.cpp:154
 msgid "Light streaks"
-msgstr ""
+msgstr "Γραμμές Φωτός"
 
 #. The name of the setting that enables horizontal scanlines.
 #: /client/application/pewpewlive/ui/screens/screen_configure_graphics.cpp:162
@@ -912,13 +912,13 @@ msgstr "Βινιέτα"
 #. game.
 #: /client/application/pewpewlive/ui/screens/screen_configure_graphics.cpp:200
 msgid "Resolution"
-msgstr ""
+msgstr "Ανάλυση"
 
 #. The name of the setting for when you select the "full" resolution, as
 #. opposed to downsampled resolutions.
 #: /client/application/pewpewlive/ui/screens/screen_configure_graphics.cpp:203
 msgid "Full"
-msgstr ""
+msgstr "Φούλ"
 
 #. The color "black"
 #: /client/application/pewpewlive/ui/screens/screen_configure_graphics.cpp:220
@@ -955,7 +955,7 @@ msgstr "Χρώμα Φόντου"
 #. of the levels is deformed by explosions and shots.
 #: /client/application/pewpewlive/ui/screens/screen_configure_graphics.cpp:245
 msgid "Background deformation"
-msgstr ""
+msgstr "Παραμόρφωση Φόντου"
 
 #. Name of the setting for when the game is shown in a window.
 #: /client/application/pewpewlive/ui/screens/screen_configure_graphics.cpp:257
@@ -1051,7 +1051,7 @@ msgstr "Αποτυχία αίτησης διαγραφή λογαριασμού"
 
 #: /client/application/pewpewlive/ui/screens/screen_confirm_action.cpp:97
 msgid "Are you sure?"
-msgstr ""
+msgstr "Είστε σίγουρος?"
 
 #. Displayed in a button. The button is used in menus asking whether to
 #. confirm an action.
@@ -1091,162 +1091,162 @@ msgstr "Εγκυκλοπαίδεια"
 #. "... as shown by the ◬ indicator."
 #: /client/application/pewpewlive/ui/screens/screen_encyclopedia.cpp:78
 msgid "Enemies release Pointonium when destroyed. The amount spawned scales with your kill rate, as shown by the %s indicator. Gathering Pointonium increases your score."
-msgstr ""
+msgstr "Οι εχθροί απελευθερώνουν κρύσταλλα όταν καταστρέφονται. Η ποσότητα αυξάνεται με το πόσο γρήφορα τα καταστρέφεις, δεδομένο από τον δείκτη %s. Τα κρύσταλλα δίνουν σκόρ."
 
 #. Description of the "Asteroid" enemy
 #: /client/application/pewpewlive/ui/screens/screen_encyclopedia.cpp:91
 msgid "A bumpy, white asteroid that floats in space. Shoot it and it splits into multiple smaller parts. Exists in 4 different sizes."
-msgstr ""
+msgstr "Ένας τραχύς, άσπρος αστεροϊδής αιωρείται στο διάστημα. Πυροβόλησέ το και σπάει σε μικρα κομμάτια. Εμφανίζεται σε 4 διαστάσεις."
 
 #. Description of the "BAF" enemy
 #: /client/application/pewpewlive/ui/screens/screen_encyclopedia.cpp:102
 msgid "This yellow, arrow-shaped drone zips predictably back and forth."
-msgstr ""
+msgstr "Αυτό το κίτρινο, βελοϊδή drone ταλαντεύεται πέρα δώθε."
 
 #. Description of the "Red BAF" enemy
 #: /client/application/pewpewlive/ui/screens/screen_encyclopedia.cpp:110
 msgid "This red arrow-shaped drone mirrors the familiar movements of the standard BAF, but it is much stronger posing a greater threat."
-msgstr ""
+msgstr "Αυτό το κόκκινο βελοϊδη drone παρουσιάζει όμοια συμπεριφορά του κανονικού BAF, αλλά είναι πολύ πιο δυνατό και συνεπώς επικίνδυνο."
 
 #. Description of the "Blue BAF" enemy
 #: /client/application/pewpewlive/ui/screens/screen_encyclopedia.cpp:118
 msgid "Unlike its yellow and red counterparts, it bounces off walls in unpredictable directions, making its movement difficult to anticipate."
-msgstr ""
+msgstr "Σ' αντίθεση με το κίτρινο και κόκκινο είδος του, αυτό αντανακλάται σε τοιχώματα ακανόνιστα, κάνοντας τις κινήσεις του δύσκολα προβλέψιμες."
 
 #. Description of the "Brownian" enemy
 #: /client/application/pewpewlive/ui/screens/screen_encyclopedia.cpp:145
 msgid "A tetrahedron-shaped enemy that advances on your position with erratic, unpredictable movements."
-msgstr ""
+msgstr "Ένας τετραεδροϊδής εχθρός που προχωρά προς τα εσένα σε σποραδικές εξελίξεις."
 
 #. Description of the "Crowders" enemy
 #: /client/application/pewpewlive/ui/screens/screen_encyclopedia.cpp:161
 msgid "An octahedron-shaped enemy that slowly advances on you. Tends to form dense crowds with other Crowders."
-msgstr ""
+msgstr "Ένας οκταεδροϊδής εχθρός που έρχεται σιγά σιγά προς τα εσένα. Τείνει να μαζεύται με άλλα Crowders."
 
 #. Description of the "Dodger" enemy
 #: /client/application/pewpewlive/ui/screens/screen_encyclopedia.cpp:169
 msgid "An hourglass-shaped enemy that advances towards the nearest ship while actively evading projectiles. Like Crowders, has a tendency to form crowds."
-msgstr ""
+msgstr "Ένας κλεψυδροϊδής εχθρός που πάει προς το κοντινότερο πλοίο, ταυτόχρονα αποφεύγοντας σφαίρες. Όπως τα Crowders, έχει την τάση να μαζεύται με άλλους του είδους του."
 
 #. Description of the "Exploder" enemy
 #: /client/application/pewpewlive/ui/screens/screen_encyclopedia.cpp:177
 msgid "An inscribed polygram that advances towards the nearest ship. Upon its destruction, releases a blast of energy that damages any ship it touches."
-msgstr ""
+msgstr "Ένα χαραγμένο πολύγραμμο το οποίο τείνει προς το κοντινότερο πλοίο. Όταν καταστρέφεται, απελευθερώνει μια ριπή ενέργειας που βλάπτει τα κοντινά πλοία."
 
 #. Description of the "Inertiac" enemy
 #: /client/application/pewpewlive/ui/screens/screen_encyclopedia.cpp:189
 msgid "Made of rotating concentric circles, it plunges towards the nearest ship with inertia. Very resistant to damage, it can fortunately be repelled with bullets."
-msgstr ""
+msgstr "Φτιαγμένο από περιστρεφόμενους ομόκεντρους κύκλους, βουτά προς το κοντινότερο πλοίο με αδράνεια. Ιδιαίτερα ανθεκτικό, αλλά "
 
 #. Description of the "Kamikaze" enemy
 #: /client/application/pewpewlive/ui/screens/screen_encyclopedia.cpp:198
 msgid "A flying ship that relentlessly scans for a prey. Once it locks onto you, it immediately charges forward, attempting to ram you head-on"
-msgstr ""
+msgstr "Ένα ιπτάμενο πλοίο που ασταμάτητα σκανάρει για το επόμενό του θύμα. Με το που σε πιάσει στόχο, πάει αμέσως να συγκρουστεί με σένα."
 
 #. Description of the "Pink Mothership" enemy
 #: /client/application/pewpewlive/ui/screens/screen_encyclopedia.cpp:207
 msgid "A pink triangle-shaped mothership that roams the levels. Upon its destruction it unleashes three arcs of bullets from its sides."
-msgstr ""
+msgstr "Ένα ρόζ τριγωνικό mothership που τριγυρνά τον χώρο. Όταν καταστρέφεται απελευθερώνει 3 τόξα απο σφαίρες."
 
 #. Description of the "Red Mothership" enemy
 #: /client/application/pewpewlive/ui/screens/screen_encyclopedia.cpp:217
 msgid "A red square-shaped mothership that roams the levels. Upon its destruction it unleashes a barrage of homing bullets that pursue the nearest ship."
-msgstr ""
+msgstr "Ένα κόκκινο τετραγωνικό mothership που τριγυρνά τον χώρο. Όταν καταστρέφεται απελευθερώνει ένα μπαράζ από προς τα εσένα κατευθυνόμενες σφαίρες."
 
 #. Description of the "Orange Mothership" enemy
 #: /client/application/pewpewlive/ui/screens/screen_encyclopedia.cpp:227
 msgid "An orange, pentagon-shaped mothership that roams the levels. Upon its destruction it fires six bullets in a hexagon pattern."
-msgstr ""
+msgstr "Ένα πορτοκαλί πενταγωνικό mothership που τριγυρνά τον χώρο. Όταν καταστρέφεται απελευθερώνει έξι σφαίρες σε σχήμα εξαγώνου."
 
 #. Description of the "Green Mothership" enemy
 #: /client/application/pewpewlive/ui/screens/screen_encyclopedia.cpp:237
 msgid "A green, hexagon-shaped mothership that roams the levels. Upon its destruction it unleashes a circle of bullets."
-msgstr ""
+msgstr "Ένα πράσινο εξαγωνικό mothership που τριγυρνά τον χώρο. Όταν καταστρέφεται απελευθερώνει σφαίρες σε σχήμα κύκλου."
 
 #. Description of the "Cyan Mothership" enemy
 #: /client/application/pewpewlive/ui/screens/screen_encyclopedia.cpp:247
 msgid "A cyan, heptagon-shaped mothership that roams the levels. Upon its destruction, it fires a dense arc of bullets towards the nearest ship."
-msgstr ""
+msgstr "Ένα γαλάζιο επταγωνικό mothership που τριγυρνά τον χώρο. Όταν καταστρέφεται απελευθερώνει πολές σφαίρες σε σχήμα ενός τόξου προς το κοντινότερο πλοίο."
 
 #. Description of the "Super Pink Mothership" enemy
 #: /client/application/pewpewlive/ui/screens/screen_encyclopedia.cpp:257
 msgid "An extra-large, pink, triangle-shaped mothership. Upon its destruction, unleashes three arcs of large bullets from its sides."
-msgstr ""
+msgstr "Ένα τεράστιο ρόζ τριγωνικό mothership. Όταν καταστρέφεται απελευθερώνει 3 τόξα απο μεγάλες σφαίρες."
 
 #. Description of the "Super Red Mothership" enemy
 #: /client/application/pewpewlive/ui/screens/screen_encyclopedia.cpp:267
 msgid "An extra-large, red, squared-shaped mothership. Upon its destruction, unleashes large homing bullets that actively pursue the nearest ship."
-msgstr ""
+msgstr "Ένα τεράστιον κόκκινο τετραγωνικό mothership. Όταν καταστρέφεται απελευθερώνει ένα μπαράζ από μεγάλες, προς τα εσένα κατευθυνόμενες σφαίρες"
 
 #. Description of the "Super Orange Mothership" enemy
 #: /client/application/pewpewlive/ui/screens/screen_encyclopedia.cpp:277
 msgid "An extra-large orange, pentagon-shaped mothership. Upon its destruction it fires four times the number of bullets compared to its standard counterpart."
-msgstr ""
+msgstr "Ένα τεράστιο πορτοκαλί πενταγωνικό mothership. Όταν καταστρέφεται απελευθερώνει τέσσερις φορές πιο πολλές σφαίρες σε σύγκριση με το κανονικό είδος του."
 
 #. Description of the "Super Green Mothership" enemy
 #: /client/application/pewpewlive/ui/screens/screen_encyclopedia.cpp:287
 msgid "An extra-large green, hexagon-shaped mothership. Upon its destruction, fires an extremely dense circle of large and fast bullets."
-msgstr ""
+msgstr "Ένα τεράστιο πράσινο εξαγωνικό mothership. Όταν καταστρέφεται απελευθερώνει πάρα πολλές μεγάλες σφαίρες σε σχήμα κύκλου."
 
 #. Description of the "Super Cyan Mothership" enemy
 #: /client/application/pewpewlive/ui/screens/screen_encyclopedia.cpp:297
 msgid "An extra-large cyan, heptagon-shaped mothership. Upon its destruction, fires a huge arc of large and fast bullets towards the nearest ship."
-msgstr ""
+msgstr "Ένα τεράστιο γαλάζιο επταγωνικό mothership. Όταν καταστρέφεται απελευθερώνει πολές μεγάλες σφαίρες σε σχήμα ενός τόξου προς το κοντινότερο πλοίο."
 
 #. Description of the "Rolling Cube" enemy
 #: /client/application/pewpewlive/ui/screens/screen_encyclopedia.cpp:307
 msgid "A cube-shaped enemy that rolls through the levels. It constantly seeks out the nearest ship, and its speed increases progressively over time."
-msgstr ""
+msgstr "Ένας κυβικός εχθρός που κυλάει στον χώρο. Συνεχώς ψάχνει για το κοντινότερο πλοίο, και η ταχύτητα του αυξάνεται με την πάροδο του χρόνου."
 
 #. Description of the "Rolling Sphere" enemy
 #: /client/application/pewpewlive/ui/screens/screen_encyclopedia.cpp:317
 msgid "A spherical enemy that rolls around the levels, bouncing off walls. While immune to standard bullets, it will shrink when hit by a Freeze bomb."
-msgstr ""
+msgstr "Ένας σφαιρικός εχθρός που κυλάει στον χώρο, αντανακλώντας στα τοιχώματα. Ενώ οι σφαίρες δεν τον βλάπτουν, συρρικνώνεται υπό την επίρρεια μιας βόμβας πάγου."
 
 #. Description of the "Spiny" enemy
 #: /client/application/pewpewlive/ui/screens/screen_encyclopedia.cpp:345
 msgid "An arrow-shaped enemy that moves along circular paths, bouncing of walls. Possesses a tendency to drift towards nearby ships."
-msgstr ""
+msgstr "Ένας βελοϊδης εχθρός που κουνιέται κυκλικά, αντανακλώντας στα τοιχώματα. Τείνει να κατευθύνεται προς τα κοντινότερα πλοία."
 
 #. Description of the "Splitter" enemy
 #: /client/application/pewpewlive/ui/screens/screen_encyclopedia.cpp:353
 msgid "A pink, flower-shaped enemy that drifts in random directions. Upon its destruction, it unleashes petals that scatter in a circular pattern."
-msgstr ""
+msgstr "Ένας ρόζ, λουλουδένιος εχθρός που περιπλανιέται. Όταν καταστρέφεται, εκτοξεύει πέταλα τα οποία κουνιούνται κυκλικά."
 
 #. Description of the "UFO" enemy
 #: /client/application/pewpewlive/ui/screens/screen_encyclopedia.cpp:361
 msgid "A red, flying saucer shaped enemy that glides across the levels. Regularly shoot bullets towards the nearest ship that also happen to damage other enemies."
-msgstr ""
+msgstr "Ένας κόκκινος, υπτάμενος, αιωρούμενος δίσκος. Τακτικά πυροβολά προς το κοντινότερο πλοίο σφαίρες που μπορούν να βλάψουν άλλους εχθρούς."
 
 #. Description of the "Wary" enemy
 #: /client/application/pewpewlive/ui/screens/screen_encyclopedia.cpp:371
 msgid "A small blue-purple hexagon-shaped enemy that wanders aimlessly through the levels. Fires homing bullets towards the nearest ship."
-msgstr ""
+msgstr "Ένας μικρός μπλε-μωβ εξαγωνικός εχθρός που περιπλανιέται τυχαία στον χώρο. Βγάζει σφάιρες που κατευθύνονται προς το κοντινότερο πλοίο."
 
 #. Description of the Shield bonus
 #: /client/application/pewpewlive/ui/screens/screen_encyclopedia.cpp:379
 msgid "Grants additional shield points."
-msgstr ""
+msgstr "Δίνει επιπλέον ασπίδες."
 
 #. Description of the Weapon bonus
 #: /client/application/pewpewlive/ui/screens/screen_encyclopedia.cpp:389
 msgid "Grants a weapon upgrade upon pickup. Usually temporary."
-msgstr ""
+msgstr "Δίνει ένα όπλο όταν το ακουμπάς. Συνήθως προσωρινά."
 
 #. Description of the Speed bonus
 #: /client/application/pewpewlive/ui/screens/screen_encyclopedia.cpp:412
 msgid "Grants a speed boost upon pickup. Usually temporary."
-msgstr ""
+msgstr "Σε κάνει πιο γρήγορο. Συνήθως προσωρινά."
 
 #. Description of the Mace bonus
 #: /client/application/pewpewlive/ui/screens/screen_encyclopedia.cpp:422
 msgid "Grants a Mace upon pickup. Usually temporary."
-msgstr ""
+msgstr "Δίνει ένα απελατίκι. Συνήθως προσωρινά."
 
 #. Description of the Entanglement Pad
 #: /client/application/pewpewlive/ui/screens/screen_encyclopedia.cpp:432
 msgid "Appears in groups in multiplayer. Occupy all pads to trigger a bonus."
-msgstr ""
+msgstr "Εμφανίζεται σε ομάδες στο multiplayer. Μπείτε ο καθένας σ'ενα και παίρνεται bonus."
 
 #. Used in the Encyclopedia to show the health of a destroyable entity.
 #. The %s is replaced by a number or a set of numbers
@@ -1255,7 +1255,7 @@ msgstr ""
 #. Health: 1, 2, 3
 #: /client/application/pewpewlive/ui/screens/screen_encyclopedia.cpp:488
 msgid "Health: %s"
-msgstr ""
+msgstr "Ζωή: %s"
 
 #. Used in the Encyclopedia to show the damage that an entity does.
 #. The %s is replaced by a number or a set of numbers
@@ -1264,7 +1264,7 @@ msgstr ""
 #. Damage: 1, 2, 3
 #: /client/application/pewpewlive/ui/screens/screen_encyclopedia.cpp:495
 msgid "Damage: %s"
-msgstr ""
+msgstr "Ζημιά: %s"
 
 #. Used in the Encyclopedia to show the points that an entity gives out.
 #. The %s is replaced by a number or a set of numbers
@@ -1273,7 +1273,7 @@ msgstr ""
 #. Points: 1, 2, 3
 #: /client/application/pewpewlive/ui/screens/screen_encyclopedia.cpp:502
 msgid "Points: %s"
-msgstr ""
+msgstr "Πόντοι: %s"
 
 #. Title string for new World record Feed entries
 #: /client/application/pewpewlive/ui/screens/screen_feed.cpp:33
@@ -1420,29 +1420,29 @@ msgstr "Φορτωμένη <%s>"
 #. The text in the button that players press to join a Blitz
 #: /client/application/pewpewlive/ui/screens/screen_join_blitz.cpp:34
 msgid "Join Blitz"
-msgstr ""
+msgstr "Mπές Blitz"
 
 #. Explanation text for Blitz
 #: /client/application/pewpewlive/ui/screens/screen_join_blitz.cpp:51
 msgid "Blitz are multiplayer competitions made up of multiple rounds, with up to 32 players.\nDuring each round the goal is to score as much as possible.\n\nAt the end of the competition, everybody is ranked based on their performance."
-msgstr ""
+msgstr "Τα Blitz είναι multiplayer διαγωνισμοί αποτελούμενοι από πολλούς γύρους, μέχρι 32 παίκτες.\nΚάθε γύρω προσπαθείς να μαζέψεις όσο πιο πολύ σκόρ μπορείς.\n\nΣτο τέλος, όλοι βαθμολογούνται βάσει τις επιδόσεις τους."
 
 #. Text appended to the explanation text for Blitz
 #: /client/application/pewpewlive/ui/screens/screen_join_blitz.cpp:53
 msgid "Good luck!"
-msgstr ""
+msgstr "Καλή τύχη!"
 
 #. Used for showing how many players are waiting in a Blitz.
 #. For example: "waiting: 3"
 #: /client/application/pewpewlive/ui/screens/screen_join_blitz.cpp:77
 msgid "waiting: %s"
-msgstr ""
+msgstr "περιμένουν: %s"
 
 #. Used for showing how many players are playing in a Blitz.
 #. For example: "playing: 13"
 #: /client/application/pewpewlive/ui/screens/screen_join_blitz.cpp:80
 msgid "playing: %s"
-msgstr ""
+msgstr "παίζουν: %s"
 
 #: /client/application/pewpewlive/ui/screens/screen_lan_create_or_join.cpp:38
 msgid "Local multiplayer"
@@ -1506,22 +1506,22 @@ msgstr "Νέα Κοσμητικά"
 #. data you want to erase from disk.
 #: /client/application/pewpewlive/ui/screens/screen_manage_storage.cpp:16
 msgid "Manage local data"
-msgstr ""
+msgstr "Διαχείρηση αποθηκευμένων δεδομένων"
 
 #. Shown in the button that erases local leaderboards
 #: /client/application/pewpewlive/ui/screens/screen_manage_storage.cpp:52
 msgid "Erase local leaderboards"
-msgstr ""
+msgstr "Διαγραφή αποθηκευμένα leaderboards"
 
 #. Shown in the button that erases local replays
 #: /client/application/pewpewlive/ui/screens/screen_manage_storage.cpp:61
 msgid "Erase local replays"
-msgstr ""
+msgstr "Διαγραφή αποθηκευμένων replays"
 
 #. Shown in the button that resets the daily quest.
 #: /client/application/pewpewlive/ui/screens/screen_manage_storage.cpp:75
 msgid "Reset daily quest"
-msgstr ""
+msgstr "Επαναφορά καθημερινής αποστολής"
 
 #: /client/application/pewpewlive/ui/screens/screen_multiplayer_lobby.cpp:110
 msgid "Room is full"
@@ -1551,13 +1551,13 @@ msgstr "Ακύρωση"
 #. The player is connecting.
 #: /client/application/pewpewlive/ui/screens/screen_multiplayer_lobby.cpp:290
 msgid "Connecting..."
-msgstr ""
+msgstr "Συνδέεται.."
 
 #. In the multiplayer, describes the state that a player is in:
 #. The player is playing.
 #: /client/application/pewpewlive/ui/screens/screen_multiplayer_lobby.cpp:296
 msgid "Playing"
-msgstr ""
+msgstr "Παίζοντας"
 
 #: /client/application/pewpewlive/ui/screens/screen_multiplayer_lobby.cpp:350
 msgid "Waiting for other players..."
@@ -1647,7 +1647,7 @@ msgstr "Μπαίνετε στο δωμάτιο"
 #. on a multiplayer room.
 #: /client/application/pewpewlive/ui/screens/screen_online_join_room.cpp:63
 msgid "Getting room informations"
-msgstr ""
+msgstr "Λήψη πληροφοριών δωματίου"
 
 #. Error message shown when failing to join a multiplayer room
 #: /client/application/pewpewlive/ui/screens/screen_online_join_room.cpp:86
@@ -1666,11 +1666,11 @@ msgstr "Το δωμάτιο δεν υπάρχει πια"
 #. a multiplayer room.
 #: /client/application/pewpewlive/ui/screens/screen_online_join_room.cpp:119
 msgid "Starting UDP hole punching"
-msgstr ""
+msgstr "Έναρξη UDP hole punching"
 
 #: /client/application/pewpewlive/ui/screens/screen_online_join_room.cpp:139
 msgid "Failed to connect to host"
-msgstr ""
+msgstr "Αποτυχία σύνδεσης στον πάροχο"
 
 #: /client/application/pewpewlive/ui/screens/screen_online_list_rooms.cpp:106
 msgid "Online multiplayer"
@@ -1680,18 +1680,18 @@ msgstr "Διαδικτυακό Multiplayer"
 #. Blitz
 #: /client/application/pewpewlive/ui/screens/screen_play_blitz.cpp:189
 msgid "Joining Blitz"
-msgstr ""
+msgstr "Μπαίνεται στο Blitz"
 
 #. Message shown when a player is disconnected from a Blitz
 #: /client/application/pewpewlive/ui/screens/screen_play_blitz.cpp:253
 msgid "Disconnected from Blitz"
-msgstr ""
+msgstr "Αποσυνδεθήκατε από το Blitz"
 
 #. The string shown to players in the waiting room while waiting for
 #. the previous Blitz to finish.
 #: /client/application/pewpewlive/ui/screens/screen_play_blitz.cpp:408
 msgid "Waiting for previous Blitz..."
-msgstr ""
+msgstr "Σε αναμονή για το προηγούμενο Blitz..."
 
 #. The string shown while waiting for additional players to join a
 #. Blitz. For the record, the number of players required and the number
@@ -1699,48 +1699,48 @@ msgstr ""
 #. will be shown: "Waiting for players 7/10"
 #: /client/application/pewpewlive/ui/screens/screen_play_blitz.cpp:418
 msgid "Waiting for players"
-msgstr ""
+msgstr "Σε ανομονή για παίκτες"
 
 #. Shown during a Blitz. Is used for showing how much time is left
 #. before the next round starts. The %s is replaced with a time in
 #. seconds, for example: Starting in 5.3s
 #: /client/application/pewpewlive/ui/screens/screen_play_blitz.cpp:640
 msgid "Starting in %s"
-msgstr ""
+msgstr "Ξεκινώντας σε %s"
 
 #. Text shown when the player tries to exit a Blitz.
 #: /client/application/pewpewlive/ui/screens/screen_play_blitz.cpp:701
 msgid "Are you sure you want to exit the Blitz?"
-msgstr ""
+msgstr "Είστε σίγουρος θέλεται να βγείτε από το Blitz;"
 
 #. The string shown in a button to claim rewards from completing a quest
 #: /client/application/pewpewlive/ui/screens/screen_quests.cpp:162
 msgid "Claim"
-msgstr ""
+msgstr "Διεκδίκηση"
 
 #. The title of the screen that shows the quests available
 #: /client/application/pewpewlive/ui/screens/screen_quests.cpp:201
 msgid "Quests"
-msgstr ""
+msgstr "Αποστολές"
 
 #. Message shown when downloading quests has failed.
 #: /client/application/pewpewlive/ui/screens/screen_quests.cpp:281
 msgid "Failed to download quests"
-msgstr ""
+msgstr "Αποτυχία κατεβάσματος αποστολών"
 
 #. Message shown when the game is too old and needs to be updated to
 #. support the new quests.
 #: /client/application/pewpewlive/ui/screens/screen_quests.cpp:293
 msgid "Incompatible quests: the game needs to be updated."
-msgstr ""
+msgstr "Ασύμβατες αποστολές: το παιχνίδι θέλει αναβάθμιση."
 
 #: /client/application/pewpewlive/ui/screens/screen_quests_claim_xp.cpp:64
 msgid "Failed to claim! No internet?"
-msgstr ""
+msgstr "Αποτυχία διεκδίκησης! Δεν έχετε ιντερνετ μήπως;"
 
 #: /client/application/pewpewlive/ui/screens/screen_quests_claim_xp.cpp:96
 msgid "Successfully claimed XP!"
-msgstr ""
+msgstr "Διεκδικήσατε τα XP επιτυχώς!"
 
 #: /client/application/pewpewlive/ui/screens/screen_select_development_level.cpp:20
 msgid "Developer mode"
@@ -1752,7 +1752,7 @@ msgstr "Επιλέξτε τύπο multiplayer"
 
 #: /client/application/pewpewlive/ui/screens/screen_select_multiplayer_type.cpp:36
 msgid "Compete in rounds against 3 or more people!"
-msgstr ""
+msgstr "Διαγωνιστείτε σε γύρους ενάντια 3 ή περισσότερους παίκτες!"
 
 #: /client/application/pewpewlive/ui/screens/screen_select_multiplayer_type.cpp:61
 msgid "Play with people around the world!"
@@ -1911,7 +1911,7 @@ msgstr "UI"
 #. Label used to show a vibration setting next to an on/off switch
 #: /client/application/pewpewlive/ui/screens/screen_settings.cpp:156
 msgid "Vibration"
-msgstr ""
+msgstr "Δόνηση"
 
 #: /client/application/pewpewlive/ui/screens/screen_settings.cpp:174
 msgid "Start tutorial"
@@ -2001,7 +2001,7 @@ msgstr "Δείξε αιωρούμενο μήνυμα"
 #. the UI transition animation in-game.
 #: /client/application/pewpewlive/ui/screens/screen_settings_ui.cpp:216
 msgid "Show UI transition animation"
-msgstr ""
+msgstr "Στυλιστική μετάβαση UI οθόνων"
 
 #. Shown in a label in the settings. The %s is replaced by a percentage, for
 #. example: "UI Scale: 90%"
@@ -2084,25 +2084,25 @@ msgstr "Ανέβασμα replay για %s."
 #. (=no filtering is done).
 #: /client/application/pewpewlive/ui/screens/screen_view_achievements.cpp:62
 msgid "all"
-msgstr ""
+msgstr "όλα"
 
 #. Shown in the achievement filter, when only the "very high scores"
 #. achievements are listed.
 #: /client/application/pewpewlive/ui/screens/screen_view_achievements.cpp:65
 msgid "very high score"
-msgstr ""
+msgstr "πολύ υψηλό σκόρ"
 
 #. Shown in the achievement filter, when only "inertic" achievements are
 #. listed.
 #: /client/application/pewpewlive/ui/screens/screen_view_achievements.cpp:68
 msgid "inertic"
-msgstr ""
+msgstr "inertic"
 
 #. Shown in the achievement filter, when the uncategorized achievements
 #. are listed.
 #: /client/application/pewpewlive/ui/screens/screen_view_achievements.cpp:71
 msgid "other"
-msgstr ""
+msgstr "άλλα"
 
 #. Shown when a user disables comments on their profile and or levels.
 #: /client/application/pewpewlive/ui/screens/screen_view_and_add_comments.cpp:209
@@ -2293,7 +2293,7 @@ msgstr "Δημοσιεύτικε %s"
 #. number of bytes. For example: "48213 bytes"
 #: /client/application/pewpewlive/ui/screens/screen_view_level_info.cpp:45
 msgid "%s bytes"
-msgstr ""
+msgstr "%s bytes"
 
 #. Used if the level does not contain any information.
 #: /client/application/pewpewlive/ui/screens/screen_view_level_info.cpp:47
@@ -2310,7 +2310,7 @@ msgstr "Επιτεύγματα χρυσού μετάλλιου: %s"
 #. computing the XP leaderboard.
 #: /client/application/pewpewlive/ui/screens/screen_view_xp_leaderboard.cpp:83
 msgid "( excluding Extra XP )"
-msgstr ""
+msgstr "( εκτός από Έξτρα XP )"
 
 #: /client/application/pewpewlive/ui/screens/screen_watch_replay.cpp:89
 msgid "Failed to read replay."
@@ -2369,7 +2369,7 @@ msgstr "Ακραίο"
 
 #: /client/application/pewpewlive/ui/views/account_view.cpp:343
 msgid "Blitz Skill Rating: %s"
-msgstr ""
+msgstr "Blitz Βαθμολόγηση Ικανότητας: %s"
 
 #. Shown in the profile screen.
 #. The %s is replaced by the era number, for example:
@@ -2469,15 +2469,15 @@ msgstr "Δυσκολία"
 #. Shown in the button that allows users to sort by xp
 #: /client/application/pewpewlive/ui/views/sort_button.cpp:49
 msgid "XP"
-msgstr ""
+msgstr "XP"
 
 #: /client/application/pewpewlive/ui/views/top_status_bar_view.cpp:39
 msgid "Join room"
-msgstr ""
+msgstr "Μπείτε στο δωμάτιο"
 
 #: /client/application/pewpewlive/ui/views/top_status_bar_view.cpp:111
 msgid "Waiting for player"
-msgstr ""
+msgstr "Σε αναμονή για παίκτη"
 
 #. Shown after creating a multiplayer room, when players have
 #. connected to the room. The %s is replaced with a list of players,
@@ -2485,7 +2485,7 @@ msgstr ""
 #. Connected players: JF, SKPG
 #: /client/application/pewpewlive/ui/views/top_status_bar_view.cpp:143
 msgid "Connected players: %s"
-msgstr ""
+msgstr "Συνδεδεμένοι: %s"
 
 #. The label shown in the button used to enter the World.
 #: /client/application/pewpewlive/ui/views/world_selector.cpp:178
@@ -2591,9 +2591,9 @@ msgstr "εντάξει"
 
 #: /client/application/ui/ui_helpers.cpp:360
 msgid "%s minute(s)"
-msgstr ""
+msgstr "%s λεπτο/ά"
 
 #: /client/application/ui/ui_helpers.cpp:361
 msgid "%s second(s)"
-msgstr ""
+msgstr "% δευτερόλεπτο/α"
 
