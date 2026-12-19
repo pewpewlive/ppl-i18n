@@ -2595,4 +2595,4 @@ msgstr "%s λεπτο/ά"
 
 #: /client/application/ui/ui_helpers.cpp:361
 msgid "%s second(s)"
-msgstr "% δευτερόλεπτο/α"
+msgstr "%s δευτερόλεπτο/α"
